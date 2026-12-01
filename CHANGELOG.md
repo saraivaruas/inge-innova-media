@@ -6,6 +6,7 @@ uno con el cambio y otro con su documentación (este archivo y el `README.md`).
 ## [Sin publicar]
 
 ### Agregado
+- 2026-12-01: imagen de la presentación de Inge Innova para LinkedIn (`imagenes/2026-12-01_presentacion.png`).
 - 2026-11-26: dramatización de PROJEX aprobada por Jorge, con personajes creados con IA y el rótulo en todo el video (`videos/2026-11-26_projex-dramatizacion-camioneta.mp4`).
 - 2026-11-26: reel de traslados corporativos corregido (`videos/2026-11-26_traslados-corporativo-whatsapp.mp4`): el cierre muestra el WhatsApp.
 - 2026-11-26: imagen de traslados corporativos corregida (`imagenes/2026-11-26_post-traslados-corporativo-whatsapp.png`): el contacto pasa a ser el WhatsApp.
