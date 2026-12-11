@@ -23,6 +23,7 @@ con un enlace directo. Solo contiene material ya aprobado para publicar.
 | [`videos/2026-11-26_projex-dramatizacion-camioneta.mp4`](videos/2026-11-26_projex-dramatizacion-camioneta.mp4) | PROJEX | Dramatización vertical con personajes creados con IA (rotulada en el video) |
 | [`videos/2026-12-28_smarter-sense-wear-animado.mp4`](videos/2026-12-28_smarter-sense-wear-animado.mp4) | Smarter Sense Wear | Reel vertical de 19 s con texto animado, sin voz |
 | [`videos/2026-12-11_smarter-sense-wear-ampliado.mp4`](videos/2026-12-11_smarter-sense-wear-ampliado.mp4) | Smarter Sense Wear | Reel vertical de 53 s con texto animado, sin voz |
+| [`videos/2026-12-10_smarter-sense-wear-linkedin-4x5.mp4`](videos/2026-12-10_smarter-sense-wear-linkedin-4x5.mp4) | Smarter Sense Wear | El mismo video en 4:5 para el muro de LinkedIn |
 
 ## Imágenes
 

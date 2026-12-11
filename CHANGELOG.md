@@ -6,6 +6,7 @@ uno con el cambio y otro con su documentación (este archivo y el `README.md`).
 ## [Sin publicar]
 
 ### Agregado
+- 2026-12-10: versión 4:5 del reel de Smarter Sense Wear para LinkedIn (`videos/2026-12-10_smarter-sense-wear-linkedin-4x5.mp4`).
 - 2026-12-10: reel ampliado de Smarter Sense Wear aprobado por Jorge (`videos/2026-12-11_smarter-sense-wear-ampliado.mp4`).
 - 2026-12-04: reel animado de Smarter Sense Wear aprobado por Jorge (`videos/2026-12-28_smarter-sense-wear-animado.mp4`).
 - 2026-12-01: imagen de la presentación de Inge Innova para LinkedIn (`imagenes/2026-12-01_presentacion.png`).
